@@ -1,0 +1,23 @@
+[
+    {
+        "username": "김민제",
+        "id"      : "kmj20021",
+        "pw"      : "990719",
+        "nickname": "Kim",
+        "address" : "아리동"
+    },
+    {
+        "username": "정승제",
+        "id"      : "ksj20022",
+        "pw"      : "990720",
+        "nickname": "Jung",
+        "address" : "상도동"
+    },
+        {
+        "username": "1111",
+        "id": "1111",
+        "pw": "1111",
+        "nickname": "1111",
+        "address": "모현읍"
+    }
+]
